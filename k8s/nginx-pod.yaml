@@ -1,0 +1,20 @@
+# Kubernetes api version
+apiVersion: v1
+
+# Type of kubernetes object to created
+kind: Pod
+
+# Provides information about the resource like name, label
+metadata:
+ name: nginx-pod
+ labels:
+  app: nginx-pod
+
+# Consists of the core information about Pod
+spec:
+ containers:
+  - image: nginx:latest
+    name: nginx-pod
+    ports:
+     - containerPort: 80
+       protocol: TCP	
